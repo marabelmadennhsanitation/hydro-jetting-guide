@@ -54,6 +54,13 @@
 - [Hydro-jet and private drain chamber maintenance in Umm Al Quwain](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-english-hydro-jet-chamber-maintenance/)
 - [Drain unblocking and cleaning in Ajman](https://mustafahhvghmu-lmpoq.wordpress.com/ajman-english-drain-unblocking-cleaning/)
 
+## Social learning resources | منشورات توعوية متخصصة
+
+- [Instagram: تنظيف خطوط الصرف بالضغط المائي في مطاعم دبي / Dubai commercial-kitchen hydro-jetting](https://www.instagram.com/p/DgWBOlaqZyo/) — يوضح أهمية تسجيل توقيت بطء التصريف وآخر تنظيف لمصيدة الدهون قبل تحديد نطاق المعاينة. Covers what to report before professional assessment of recurrent grease-related drainage issues.
+- [Instagram Reel: متى يناسب الضغط المائي خطوط الصرف في رأس الخيمة؟ / Ras Al Khaimah hydro-jetting suitability](https://www.instagram.com/reel/DhPCERAm7Gu/) — يوضح أن اختيار المعالجة يعتمد على التراكمات وحالة مواسير الصرف وإمكانية الوصول. Explains why the method is not suitable for every blockage; the caption includes the official regional service link.
+
+المحتوى المرئي توضيحي وليس إثباتًا لأعمال منفذة. Both resources use illustrative imagery.
+
 ## Related references | لمن يريد مزيداً من التوضيح
 
 - [الدليل العام لتنظيف المجاري بالضغط المائي](https://maribsanitation.wordpress.com/hydro-jet-drain-cleaning/)
