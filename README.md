@@ -72,3 +72,10 @@
 All linked regional and technical pages were confirmed published in the WordPress content inventory on 2026-12-28 (UAE). Service visits depend on appointment, availability, pipe condition, scope, and applicable rules. The repository is supplemental documentation, not a separate business facility, indexing claim or promise of guaranteed results.
 
 **Official websites:** [Dubai, Sharjah & Ras Al Khaimah](https://maribsanitation.wordpress.com/) · [Abu Dhabi, Ajman, Umm Al Quwain & Fujairah](https://mustafahhvghmu-lmpoq.wordpress.com/) · [Official profiles and contacts](https://maribalmadinah.link/)
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [Reddit — متى يكون الضغط المائي مناسبًا مقارنة بالتسليك العادي؟](https://www.reddit.com/user/maribsanitation1/comments/1yuhveo/)
